@@ -49,3 +49,34 @@ Core implementation repositories remain private to protect intellectual property
 ## Mission
 
 **Intelligence proposes. Evidence verifies.**
+
+
+## VOLT Desktop — Operational Preview
+
+![VOLT Desktop Interface](VOLT-Dashboard.png)
+
+*Actual VOLT desktop application demonstrating
+multi-turn remote AI execution, governed authority,
+local tool integration and recorded execution evidence.*
+
+## Development Progress
+
+| Capability | Status |
+|---|---|
+| Native desktop application | Operational |
+| Local AI inference | Demonstrated |
+| Remote AI inference | Demonstrated |
+| Multi-turn AI agent execution | Passed |
+| Model-directed local tool execution | Passed |
+| Deterministic scientific computing | Demonstrated |
+| AI-directed scientific verification | Initial integration complete |
+| Independent computational assurance | Initial integration complete |
+| Governed outbound AI communication | Demonstrated |
+| Autonomous software engineering | In development |
+| Advanced provider recovery | In development |
+| Sovereign execution | Qualification in progress |
+
+VOLT is being developed independently, with an emphasis on verifiable engineering, scientific reasoning, and controlled AI execution.
+
+Integration with Grok is planned to strengthen advanced reasoning, software engineering, multi-model collaboration, and scientific discovery.
+
